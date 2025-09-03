@@ -1,4 +1,8 @@
+// SERVER: 
 "use client"
+
+// Inspired by react-hot-toast library
+// ...existing code..."use client"
 
 // Inspired by react-hot-toast library
 import * as React from "react"
